@@ -7,117 +7,56 @@
     <title>Ápice :: Una pizca de verde</title>
   </head>
   <body class="bg-hueso text-neutral-900 antialiased">
-    <!-- Header / Navegación -->
-    <header
-      class="sticky top-0 z-20 bg-crema/90 backdrop-blur border-b border-[color:var(--color-verde-50)]"
-    >
-      <div
-        id="nav"
-        class="container mx-auto max-w-[1100px] px-4 flex items-center justify-between gap-3 py-3"
-      >
-        <!-- Brand -->
-        <a class="flex items-center gap-2 font-bold tracking-wide" href="#">
-          <div
-            class="w-8 h-8 rounded-lg bg-gradient-to-br from-verde-500 to-verde-700 text-white grid place-items-center shadow"
-          >
-            <img src="/imgs/favicon.ico" alt="Planta icono" />
-          </div>
+    <!-- NAV -->
+    <header class="sticky top-0 z-20 bg-crema/90 backdrop-blur border-b border-[color:var(--color-verde-50)]">
+      <div id="nav" class="container mx-auto max-w-[1100px] px-4 flex items-center justify-between gap-3 py-3">
+        <a class="flex items-center gap-2 font-bold tracking-wide" href="index.html">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-verde-500 to-verde-700 text-white grid place-items-center shadow"><img src="/imgs/favicon.ico" alt=""></div>
           <span>Ápice</span>
         </a>
 
-        <!-- Links -->
-        <nav
-          class="hidden md:flex items-center gap-3 text-sm font-medium"
-          aria-label="Principal"
-        >
-          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#recetas"
-            >Recetas</a
-          >
-          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#bitacora"
-            >Bitácora</a
-          >
-          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#lugares"
-            >Lugares</a
-          >
-          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#sobre-mi"
-            >Sobre mí</a
-          >
-          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#contacto"
-            >Contacto</a
-          >
+        <nav class="hidden md:flex items-center gap-4 text-sm font-medium" aria-label="Principal">
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="recetas.html">Recetas</a>
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="recetas.html?type=vegana">Veganas</a>
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="recetas.html?type=vegetariana">Vegetarianas</a>
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="lugares.html">Lugares</a>
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#contacto">Contacto</a>
         </nav>
 
-        <!-- Acciones -->
         <div class="flex items-center gap-2">
-          <button
-            id="openSearch"
-            class="w-9 h-9 rounded-lg border border-[color:var(--color-verde-50)] bg-crema hover:bg-[color:var(--color-crema)]/80"
-            aria-label="Abrir buscador"
-          ></button>
-
-          <button
-            id="menuToggle"
-            class="w-9 h-9 rounded-lg border border-[color:var(--color-verde-50)] bg-crema grid place-items-center md:hidden"
-            aria-label="Abrir menú"
-          >
-            ☰
-          </button>
+          <button id="menuToggle" class="w-9 h-9 rounded-lg border border-[color:var(--color-verde-50)] bg-crema grid place-items-center md:hidden" aria-label="Abrir menú">☰</button>
         </div>
       </div>
 
       <!-- Menú móvil -->
       <div class="md:hidden hidden" id="mobileMenu">
-        <nav
-          class="container mx-auto max-w-[1100px] px-4 py-2 flex flex-col gap-1 border-t border-[color:var(--color-verde-50)] bg-crema"
-          aria-label="Principal móvil"
-        >
-          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#recetas"
-            >Recetas</a
-          >
-          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#bitacora"
-            >Bitácora</a
-          >
-          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#lugares"
-            >Lugares</a
-          >
-          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#sobre-mi"
-            >Sobre mí</a
-          >
-          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#contacto"
-            >Contacto</a
-          >
+        <nav class="container mx-auto max-w-[1100px] px-4 py-2 flex flex-col gap-1 border-t border-[color:var(--color-verde-50)] bg-crema" aria-label="Principal móvil">
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="recetas.html">Recetas</a>
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="recetas.html?type=vegana">Veganas</a>
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="recetas.html?type=vegetariana">Vegetarianas</a>
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="lugares.html">Lugares</a>
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#contacto">Contacto</a>
         </nav>
       </div>
     </header>
 
     <!-- Hero -->
     <section
-      class="relative border-b border-[color:var(--color-verde-50)] bg-cover bg-center bg-no-repeat"
-      style="background-image: url('/imgs/hero-banner.webp')"
+      class="relative border-b border-[color:var(--color-verde-50)] bg-cover bg-center bg-no-repeat [background-image:url('/imgs/hero-banner.webp')]"
       role="region"
       aria-label="Presentación"
     >
       <!-- velo suave para contraste -->
       <div class="bg-hueso/70">
         <div class="container mx-auto max-w-[1100px] px-4 py-16 grid gap-4">
-          <span
-            class="uppercase text-xs md:text-sm font-semibold tracking-widest text-verde-700"
-            >Bitácora vegetal</span
-          >
-          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
-            Ápice
-          </h1>
+          <span class="uppercase text-xs md:text-sm font-semibold tracking-widest text-verde-700">Bitácora vegetal</span>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Ápice</h1>
           <p class="text-base md:text-lg text-neutral-700 max-w-3xl">
-            El punto más alto del sabor vegetal: recetas, ideas y aprendizajes
-            de cocina vegetariana y vegana.
+            El punto más alto del sabor vegetal: recetas, ideas y aprendizajes de cocina vegetariana y vegana.
           </p>
 
           <!-- Buscador -->
-          <form
-            class="flex flex-wrap items-center gap-2 mt-2"
-            role="search"
-            aria-label="Buscar recetas e ideas"
-          >
+          <form class="flex flex-wrap items-center gap-2 mt-2" role="search" aria-label="Buscar recetas e ideas">
             <input
               id="q"
               name="q"
@@ -139,68 +78,44 @@
 
     <!-- Contenido -->
     <main id="contenido" class="container mx-auto max-w-[1100px] px-4 py-12">
-      <section
-        id="recetas"
-        class="py-10 border-b border-[color:var(--color-verde-50)]"
-      >
-        <h2 class="text-2xl md:text-3xl font-bold mb-3">Recetas</h2>
-        <p class="text-neutral-700">
-          Acá irán tus últimas recetas con etiquetas (vegano, sin gluten,
-          rápido, económico…).
-        </p>
+      <!-- DESTACADOS -->
+      <section id="destacados" class="container mx-auto max-w-[1100px] px-4 py-12">
+        <h2 class="text-2xl md:text-3xl font-bold mb-6">Destacados</h2>
+        <div id="featuredGrid" class="grid gap-4 md:grid-cols-3">
+          <!-- se rellena por JS -->
+        </div>
       </section>
 
-      <section
-        id="bitacora"
-        class="py-10 border-b border-[color:var(--color-verde-50)]"
-      >
-        <h2 class="text-2xl md:text-3xl font-bold mb-3">Bitácora</h2>
-        <p class="text-neutral-700">
-          Entradas semanales con lo que cocinaste, descubrimientos y
-          reflexiones.
-        </p>
-      </section>
+      <!-- SOBRE MÍ (card decorada) -->
+      <section id="sobre-mi" class="px-4 py-12 border-t border-[color:var(--color-verde-50)]">
+        <div class="relative overflow-hidden rounded-2xl border border-[color:var(--color-verde-50)] bg-gradient-to-br from-crema to-verde-50 shadow-sm">
+          <!-- cintita superior -->
+          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-verde-500/70 via-verde-400 to-verde-600/70"></div>
 
-      <section
-        id="lugares"
-        class="py-10 border-b border-[color:var(--color-verde-50)]"
-      >
-        <h2 class="text-2xl md:text-3xl font-bold mb-3">Lugares</h2>
-        <p class="text-neutral-700">
-          Mapa/listado de restaurantes y bares vegetarianos/veganos
-          recomendados.
-        </p>
-      </section>
-
-      <section
-        id="sobre-mi"
-        class="py-10 border-b border-[color:var(--color-verde-50)]"
-      >
-        <h2 class="text-2xl md:text-3xl font-bold mb-3">Sobre mí</h2>
-        <p class="text-neutral-700">
-          Tu historia, motivaciones y enfoque de cocina vegetal.
-        </p>
-      </section>
-
-      <section id="contacto" class="py-10">
-        <h2 class="text-2xl md:text-3xl font-bold mb-3">Contacto</h2>
-        <p class="text-neutral-700">Formulario o enlaces a tus redes.</p>
+          <div class="p-6 md:p-8 grid md:grid-cols-[auto,1fr] items-center gap-6">
+            <div class="w-20 h-20 rounded-full bg-gradient-to-br from-verde-500 to-verde-700 text-white grid place-items-center text-3xl font-extrabold shadow">
+              <img src="/imgs/sobre-mi.png" alt="Gatito con lentes de sol">
+            </div>
+            <div>
+              <h2 class="text-2xl md:text-3xl font-bold mb-3">Un ápice de mí</h2>
+              <p class="text-neutral-700 max-w-3xl">
+                Hola, soy la autora de Ápice. Mi nombre es Khiara, y desde que tengo 15 años aproximádamente, 
+                he decidido llevar una dieta vegetariana. A lo largo de los años, he explorado y experimentado con diversas recetas y 
+                estilos de cocina que se centran en ingredientes vegetales. Mi pasión por la cocina vegetariana y vegana me ha llevado a crear este espacio, 
+                donde comparto mis recetas favoritas, consejos culinarios y experiencias personales relacionadas con la alimentación basada en plantas. 
+                Espero que encuentres inspiración y disfrutes de las deliciosas opciones que la cocina vegetal tiene para ofrecer.
+            </div>
+          </div>
+        </div>
       </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-verde-600 text-white mt-12">
-      <div
-        class="container mx-auto max-w-[1100px] px-4 py-6 text-sm text-center"
-      >
+    <!-- Footer (sin espacio superior “despegado”) -->
+    <footer id="contacto" class="bg-verde-600 text-white">
+      <div class="container mx-auto max-w-[1100px] px-4 py-6 text-sm text-center">
         <span>
-          &copy; Ápice — Hecho con plantas 🌿 —
-          <a
-            href="https://github.com/razzolinik"
-            target="_blank"
-            rel="noopener"
-            class="font-semibold underline hover:text-verde-200 transition"
-          >
+          &copy; <span id="year"></span> Ápice — Hecho con plantas 🌿 —
+          <a href="https://github.com/razzolinik" target="_blank" rel="noopener" class="font-semibold underline hover:text-verde-200 transition">
             Github
           </a>
         </span>
