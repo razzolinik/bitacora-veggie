@@ -1,0 +1,9 @@
+/* src/style.css */
+@import "tailwindcss";
+@theme {
+  --color-hueso:#f6f3ea; --color-crema:#fffdf7;
+  --color-verde-50:#e6f3ea; --color-verde-100:#d7f0e0;
+  --color-verde-200:#bfe6cc; --color-verde-300:#a6dbb7;
+  --color-verde-400:#8ccd9f; --color-verde-500:#6bbf80;
+  --color-verde-600:#57ab6d; --color-verde-700:#4b925d;
+}

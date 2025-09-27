@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/imgs/favicon.ico" type="image/x-icon" />
+    <title>Ápice :: Una pizca de verde</title>
+  </head>
+  <body class="bg-hueso text-neutral-900 antialiased">
+    <!-- Header / Navegación -->
+    <header
+      class="sticky top-0 z-20 bg-crema/90 backdrop-blur border-b border-[color:var(--color-verde-50)]"
+    >
+      <div
+        id="nav"
+        class="container mx-auto max-w-[1100px] px-4 flex items-center justify-between gap-3 py-3"
+      >
+        <!-- Brand -->
+        <a class="flex items-center gap-2 font-bold tracking-wide" href="#">
+          <div
+            class="w-8 h-8 rounded-lg bg-gradient-to-br from-verde-500 to-verde-700 text-white grid place-items-center shadow"
+          >
+            <img src="/imgs/favicon.ico" alt="Planta icono" />
+          </div>
+          <span>Ápice</span>
+        </a>
+
+        <!-- Links -->
+        <nav
+          class="hidden md:flex items-center gap-3 text-sm font-medium"
+          aria-label="Principal"
+        >
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#recetas"
+            >Recetas</a
+          >
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#bitacora"
+            >Bitácora</a
+          >
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#lugares"
+            >Lugares</a
+          >
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#sobre-mi"
+            >Sobre mí</a
+          >
+          <a class="px-2 py-1 rounded-md hover:bg-verde-50" href="#contacto"
+            >Contacto</a
+          >
+        </nav>
+
+        <!-- Acciones -->
+        <div class="flex items-center gap-2">
+          <button
+            id="openSearch"
+            class="w-9 h-9 rounded-lg border border-[color:var(--color-verde-50)] bg-crema hover:bg-[color:var(--color-crema)]/80"
+            aria-label="Abrir buscador"
+          ></button>
+
+          <button
+            id="menuToggle"
+            class="w-9 h-9 rounded-lg border border-[color:var(--color-verde-50)] bg-crema grid place-items-center md:hidden"
+            aria-label="Abrir menú"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil -->
+      <div class="md:hidden hidden" id="mobileMenu">
+        <nav
+          class="container mx-auto max-w-[1100px] px-4 py-2 flex flex-col gap-1 border-t border-[color:var(--color-verde-50)] bg-crema"
+          aria-label="Principal móvil"
+        >
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#recetas"
+            >Recetas</a
+          >
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#bitacora"
+            >Bitácora</a
+          >
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#lugares"
+            >Lugares</a
+          >
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#sobre-mi"
+            >Sobre mí</a
+          >
+          <a class="px-3 py-2 rounded-md hover:bg-verde-50" href="#contacto"
+            >Contacto</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section
+      class="relative border-b border-[color:var(--color-verde-50)] bg-cover bg-center bg-no-repeat"
+      style="background-image: url('/imgs/hero-banner.webp')"
+      role="region"
+      aria-label="Presentación"
+    >
+      <!-- velo suave para contraste -->
+      <div class="bg-hueso/70">
+        <div class="container mx-auto max-w-[1100px] px-4 py-16 grid gap-4">
+          <span
+            class="uppercase text-xs md:text-sm font-semibold tracking-widest text-verde-700"
+            >Bitácora vegetal</span
+          >
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+            Ápice
+          </h1>
+          <p class="text-base md:text-lg text-neutral-700 max-w-3xl">
+            El punto más alto del sabor vegetal: recetas, ideas y aprendizajes
+            de cocina vegetariana y vegana.
+          </p>
+
+          <!-- Buscador -->
+          <form
+            class="flex flex-wrap items-center gap-2 mt-2"
+            role="search"
+            aria-label="Buscar recetas e ideas"
+          >
+            <input
+              id="q"
+              name="q"
+              type="search"
+              class="flex-1 min-w-[260px] px-4 py-2 rounded-lg border border-[color:var(--color-verde-50)] bg-crema focus:outline-none focus:ring-2 focus:ring-verde-300"
+              placeholder="Buscar recetas, ingredientes o lugares…"
+              autocomplete="off"
+            />
+            <button
+              type="submit"
+              class="px-5 py-2 rounded-lg font-semibold text-white bg-gradient-to-br from-verde-500 to-verde-700 shadow hover:scale-[1.01] transition"
+            >
+              Buscar
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contenido -->
+    <main id="contenido" class="container mx-auto max-w-[1100px] px-4 py-12">
+      <section
+        id="recetas"
+        class="py-10 border-b border-[color:var(--color-verde-50)]"
+      >
+        <h2 class="text-2xl md:text-3xl font-bold mb-3">Recetas</h2>
+        <p class="text-neutral-700">
+          Acá irán tus últimas recetas con etiquetas (vegano, sin gluten,
+          rápido, económico…).
+        </p>
+      </section>
+
+      <section
+        id="bitacora"
+        class="py-10 border-b border-[color:var(--color-verde-50)]"
+      >
+        <h2 class="text-2xl md:text-3xl font-bold mb-3">Bitácora</h2>
+        <p class="text-neutral-700">
+          Entradas semanales con lo que cocinaste, descubrimientos y
+          reflexiones.
+        </p>
+      </section>
+
+      <section
+        id="lugares"
+        class="py-10 border-b border-[color:var(--color-verde-50)]"
+      >
+        <h2 class="text-2xl md:text-3xl font-bold mb-3">Lugares</h2>
+        <p class="text-neutral-700">
+          Mapa/listado de restaurantes y bares vegetarianos/veganos
+          recomendados.
+        </p>
+      </section>
+
+      <section
+        id="sobre-mi"
+        class="py-10 border-b border-[color:var(--color-verde-50)]"
+      >
+        <h2 class="text-2xl md:text-3xl font-bold mb-3">Sobre mí</h2>
+        <p class="text-neutral-700">
+          Tu historia, motivaciones y enfoque de cocina vegetal.
+        </p>
+      </section>
+
+      <section id="contacto" class="py-10">
+        <h2 class="text-2xl md:text-3xl font-bold mb-3">Contacto</h2>
+        <p class="text-neutral-700">Formulario o enlaces a tus redes.</p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-verde-600 text-white mt-12">
+      <div
+        class="container mx-auto max-w-[1100px] px-4 py-6 text-sm text-center"
+      >
+        <span>
+          &copy; Ápice — Hecho con plantas 🌿 —
+          <a
+            href="https://github.com/razzolinik"
+            target="_blank"
+            rel="noopener"
+            class="font-semibold underline hover:text-verde-200 transition"
+          >
+            Github
+          </a>
+        </span>
+      </div>
+    </footer>
+
+    <!-- Vite -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
